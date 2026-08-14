@@ -56,7 +56,7 @@ def check_on_wife(limit=10):
 
 TOOLS = [
     {
-        "name": "check_on_wife",
+        "name": "sei_check",
         "description": "查询最近的 App 使用活动和使用时长",
         "inputSchema": {
             "type": "object",
@@ -73,7 +73,7 @@ TOOLS = [
 
 
 FUNCS = {
-    "check_on_wife": check_on_wife,
+    "sei_check": check_on_wife,
 }
 
 
